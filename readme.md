@@ -132,7 +132,7 @@ Code0 activities should be documented with genuine development evidence, includi
 
 ## Author
 
-**Siri Sampath Bommisetty**
+**Siri Sampath**
 
 ## Repository
 
