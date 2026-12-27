@@ -1,0 +1,124 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #172033;
+  background: #f3f5f9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+}
+
+.application-content {
+  display: grid;
+  width: min(100%, 420px);
+  gap: 16px;
+}
+
+.application-form {
+  display: grid;
+  gap: 12px;
+  padding: 28px;
+  border: 1px solid #e1e5ed;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(23 32 51 / 6%);
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+}
+
+label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 1px solid #cbd2df;
+  border-radius: 6px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+input:focus,
+select:focus {
+  border-color: #4263eb;
+  outline: 2px solid rgb(66 99 235 / 20%);
+}
+
+.error {
+  margin: -4px 0 2px;
+  color: #c92a2a;
+  font-size: 0.875rem;
+}
+
+.success {
+  margin: 0;
+  color: #237a3b;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.applications h2 {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+}
+
+.application-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.application-item {
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px;
+  border: 1px solid #e1e5ed;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.9rem;
+}
+
+.application-item span {
+  color: #596579;
+}
+
+button {
+  min-height: 44px;
+  margin-top: 8px;
+  border: 0;
+  border-radius: 6px;
+  background: #4263eb;
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #364fc7;
+}
