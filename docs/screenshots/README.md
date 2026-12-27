@@ -1,7 +1,7 @@
 # Screenshot evidence checklist
 
-This folder is prepared for genuine screenshots. No screenshots were available
-or captured as part of this work; do not infer completion from this checklist.
+This folder is prepared for genuine screenshots. No screenshots were captured
+as part of the recovery work; do not infer completion from this checklist.
 Capture the application running against real, sanitized records where
 applicable. Never include credentials, tokens, private connection strings, or
 personal data.
@@ -18,9 +18,3 @@ Requested evidence:
 - [ ] `delete-confirmation.png` — the confirmation prompt before deletion.
 - [ ] `mongodb-records.png` — database records from a safe, read-only view with
   secrets and personal information redacted.
-
-The current checkpoint-5 branch contains only the basic in-memory React form.
-It does not currently implement a dashboard, search/filter controls, persisted
-status updates, deletion, or MongoDB. Therefore those requested screenshots
-cannot truthfully be captured from this checkout until the corresponding
-application is restored or implemented.
